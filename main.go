@@ -1,5 +1,7 @@
 package main
 
+import "go-currency/internal/currency"
+
 import (
 	"fmt"
 	"log"
@@ -15,7 +17,7 @@ func main() {
 	if err != nil {
 		log.Fatal(err)
 	}
-	b, err := convert(a, os.Args[2])
+	b, err := currency.Convert(a, os.Args[2])
 	if err != nil {
 		log.Fatal(err)
 	}
