@@ -15,3 +15,11 @@ The internal currency package owns exchange rates and amount validation. The CLI
 ## Verification
 
 Run `go test -race ./...` and `go vet ./...`.
+
+<!-- fluxo -->
+## Exemplo de execução
+
+Informe o valor em reais seguido do código de destino. A tabela fixa de exemplo converte R$ 10,00 em US$ 1,51 e R$ 50,00 em US$ 7,55.
+
+![Duas conversões com a mesma taxa](docs/fluxo/1.png)
+<!-- /fluxo -->
